@@ -1,0 +1,8 @@
+# Programa compilado
+*.exe
+*.out
+*.o
+
+# Dados gerados pelo programa
+*.dat
+registro_sistema.txt
